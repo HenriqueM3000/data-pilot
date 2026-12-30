@@ -109,7 +109,7 @@ The free model has a usage limit and sometimes fails. If you change the model, c
 
 The tool descriptions sent to the model are written in Portuguese, like the questions it receives.
 
-## My improvement
+## Improvement
 
 I added a new metric: **average revenue per customer** (`average_revenue_per_customer`). The average ticket shows how much each order is worth; this metric shows how much each customer spent in total. The calculation is in `metrics.py`, and the tool the chat can call is in `llm.py`.
 
